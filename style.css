@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Georgia", serif;
+    background: #0d0d0d;
+    color: #f2f2f2;
+   
+}
+
+
+h1 {
+    font-family: "Times New Roman", serif;
+    letter-spacing: 1px;
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #d4d4d4;
+}
+
+
+.introducao,
+.feitos,
+.fim {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 900px;
+    background: #1a1a1a;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(0, 255, 170, 0.1);
+    
+}
+
+
+.introducao img,
+.feitos img,
+.fim img {
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.15);
+}
+
+p {
+    font-size: 20px;
+    line-height: 1.5;
+    color: #e6e6e6;
+    max-width: 500px;
+}
+
+   
